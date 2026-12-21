@@ -1,16 +1,18 @@
 ## Hi there 👋
 
-<!--
-**LambdaJAS/LambdaJAS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a backend and systems engineer. Most days go into making AI tools more useful and more dependable for people who build software.
 
-Here are some ideas to get you started:
+I like the unglamorous parts: the retries, the tracing, the speed, the thing that quietly keeps working.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I've been up to
+
+- 🤖 Agents and LLM-powered code review
+- 🔌 Bridging AI coding tools with internal codebases
+- 🌳 Function-level diffing and dependency analysis with tree-sitter
+- 🔭 Reliability: tracing, root-cause analysis and performance
+
+### Tools I like
+
+- **Languages:** Python, TypeScript, SQL, and some Rust and Haskell
+- **Backend and data:** FastAPI, Flask, PostgreSQL, Redis
+- **Infra:** Docker, Kubernetes, AWS
